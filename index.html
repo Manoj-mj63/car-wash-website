@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUICK WASH</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class = "navbar">
+            <div class = "logo">
+                <h2>QUICK <span>WASH</span></h2>
+                <i class="fas fa-car"></i>
+            </div>
+                <ul class = "nav-links">
+                    <li><a href = "#home">Home</a></li>
+                    <li><a href = "#services">Services</a></li>
+                    <li><a href = "#pricing">Pricing</a></li>
+                    <li><a href = "#contact">Contact</a></li>
+                    <li><button class ="book-btn">Book now</button></li>
+                </ul>
+                
+        </nav>
+    </header>
+    <!-- hero section -->
+     <section id ="home" class = "hero">
+         <div class="hero-content">
+            <h1>Professional Car Washing Service</h1>
+
+            <p>
+                Get your car sparkling clean in under 30 minutes!
+            </p>
+
+            <button class="schedule-btn">
+                Schedule a Wash
+            </button>
+        </div>
+     </section>
+
+     <!-- services section -->  
+      <section id = "services" class = "services">
+        <h2>Our Services</h2>
+        <div class = "service-grid">
+        <!--basic -->
+        <div class = "service-card">
+            <img src = "BasicCarPic.png" alt = "Basic Wash">
+            <div class = "service-icon">
+                <i class="fas fa-car"></i>
+            </div>
+            <h3>Basic Wash</h3>
+
+                <p>Exterior wash + tire shine</p>
+
+                <h4>$15</h4>
+
+        </div>
+        <!--premium -->
+        <div class ="service-card">
+            <img src = "PremiumCarPic.png" alt = "Premium Wash">
+            <div class = "service-icon">
+                <i class="fas fa-car"></i>
+            </div>
+            <h3>Premium Wash</h3>
+             <p>Exterior wash + interior vacuum</p>
+              <h4>$30</h4>
+        </div>
+        <!--deluxe -->
+        <div class = "service-card">
+            <img src = "DeluxeCarPic.png" alt = "Deluxe Wash">
+             <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Deluxe Wash</h3>
+                 <p>Exterior + interior + wax polish</p>
+                <h4>$50</h4>
+                </div>
+        </div>
+      </section>
+      <!-- pricing section -->
+       <section id="pricing" class="pricing">
+        <h2>Pricing</h2>
+         <div class="price-card">
+        <h3>Basic Wash</h3>
+        <p>$15</p>
+        </div>
+        <div class="price-card">
+        <h3>Premium Wash</h3>
+        <p>$30</p>
+        </div>
+        <div class="price-card">
+        <h3>Deluxe Wash</h3>
+        <p>$50</p>
+    </div>
+    </section>
+      <!--booking section-->
+      <div class="modal" id="bookingModal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Book Your Wash</h2>
+        <form>
+            <input
+                type="text"
+                placeholder="Your Name"
+                required>
+
+            <input
+                type="email"
+                placeholder="Email Address"
+                required>
+
+            <select>
+                <option>Basic Wash ($15)</option>
+                <option>Premium Wash ($30)</option>
+                <option>Deluxe Wash ($50)</option>
+            </select>
+            <button type="submit">
+                Confirm Booking
+            </button>
+        </form>
+    </div>
+</div>
+    <!-- footer section -->
+      <footer id="contact">
+        <div class="footer-container">
+            <div>
+                <h3>QuickWash</h3>
+                <p>
+                    Fast, reliable and affordable
+                    car washing services.
+                </p>
+            </div>
+            <div>
+                <h3>Contact Us</h3>
+                <p>📞 (123) 456-7890</p>
+                <p>📍 Your City</p>
+            </div>
+            <div>
+                <h3>Follow Us</h3>
+
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+        </div>
+    </footer>
+     <script src="script.js"></script>
+</body>
+</html>
